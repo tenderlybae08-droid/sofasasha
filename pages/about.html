@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8" lang="ru">
+        <title>Обо мне</title>
+        <link rel="stylesheet" href="C:\Users\Елена\Desktop\Проект\css\style.css">
+    </head>
+    <body>
+        <header>
+            <div>
+                <img src="../images/logo.webp">
+                <h1>О нас</h1>
+                <div></div>
+            </div>
+            <p>Мы учимся на 3 курсе по специальности информационные системы и программирование.</p>
+            <img src="C:\Users\Елена\Desktop\Проект\images\pes.webp">
+            <button id="themeChange">☼</button>
+        </header>
+
+        <script>
+            let themeChange = document.getElementById("themeChange");
+            let body = document.querySelector("body");
+            themeChange.addEventListener("click", () => {
+                body.classList.toggle("night");
+            })
+        </script>
+        <main id="about">
+            <ul>
+                <li>КИТТ</li>
+                <li>КАСТ</li>
+                <li>КИПО</li>
+                <li>КГТК</li>
+            </ul>
+            <div>
+                <h2>Наши личные качества: </h2>
+                <p>Добрые, милосердные и милые.</p>
+            </div>
+            <blockquote>Абоба</blockquote>
+        </main>
+        <footer>
+            <div>
+                <p>Наш сайт</p>
+                <a href="C:\Users\Елена\Desktop\Проект\index.html"><button class="returnbtn">Вернуться на главную</button></a>
+                <button id="scrollup">^</button>
+            </div>
+
+            <p id="copyright">© <a id="currentyear"></a> г., София Кочина, Зинченко Александр</p>
+        </footer>
+        <script>
+            let year = document.getElementById("currentyear");
+            document.addEventListener("DOMContentLoaded", () => {
+                let current = new Date;
+                year.textContent = current.getFullYear();
+            })
+
+            let scrollup = document.getElementById("scrollup");
+            scrollup.addEventListener("click", () => {
+                window.scrollTo(0, 0);
+            })
+        </script>
+    </body>
+</html>

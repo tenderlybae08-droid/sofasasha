@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8" lang="ru">
+        <title>Навыки</title>
+        <link rel="stylesheet" href="C:\Users\Елена\Desktop\Проект\css\style.css">
+        <script src="C:\Users\Елена\Desktop\Проект\js\script-skills.js" defer></script>
+    </head>
+    <body id="skillbody">
+        <header>
+            <div>
+                <img src="../images/logo.webp">
+                <h1>Навыки</h1>
+                <div></div>
+            </div>
+            <button id="themeChange">☼</button>
+        </header>
+
+        <script>
+            let themeChange = document.getElementById("themeChange");
+            let body = document.querySelector("body");
+            themeChange.addEventListener("click", () => {
+                body.classList.toggle("night");
+            })
+        </script>
+         <main id="skills">
+            <ul>
+                <li>
+                    <p><img src="C:\Users\Елена\Desktop\Проект\images\minecraft.webp">Майнкрафть</p>
+                    <p>Прогресс Софы<div id="progress1sofa"><p id="percent1sofa"></p></div></p>
+                    <p>Прогресс Саши<div id="progress1sasha"><p id="percent1sasha"></p></div></p>
+                </li>
+                <li>
+                    <p><img src="C:\Users\Елена\Desktop\Проект\images\web.webp">Веб-программирование</p>
+                    <p>Прогресс Софы<div id="progress2sofa"><p id="percent2sofa"></p></div></p>
+                    <p>Прогресс Саши<div id="progress2sasha"><p id="percent2sasha"></p></div></p>
+                </li>
+                <li>
+                    <p><img src="C:\Users\Елена\Desktop\Проект\images\chef.webp">Кулинария</p>
+                    <p>Прогресс Софы<div id="progress3sofa"><p id="percent3sofa"></p></div></p>
+                    <p>Прогресс Саши<div id="progress3sasha"><p id="percent3sasha"></p></div></p>
+                </li>
+            </ul>
+            <div>
+            <h2>Мягкие навыки</h2>
+                <ul>
+                    <li>Креативность</li>
+                    <li>Самоорганизация</li>
+                    <li>Работа в команде</li>
+                    <li>Уважение</li>
+                </ul>
+            </div>
+         </main>
+         <footer>
+            <div>
+                <p>Наш сайт</p>
+                <a href="C:\Users\Елена\Desktop\Проект\index.html"><button class="returnbtn">Вернуться на главную</button></a>
+                <button id="scrollup">^</button>
+            </div>
+
+            <p id="copyright">© <a id="currentyear"></a> г., София Кочина, Зинченко Александр</p>
+        </footer>
+        <script>
+            let year = document.getElementById("currentyear");
+            document.addEventListener("DOMContentLoaded", () => {
+                let current = new Date;
+                year.textContent = current.getFullYear();
+            })
+
+            let scrollup = document.getElementById("scrollup");
+            scrollup.addEventListener("click", () => {
+                window.scrollTo(0, 0);
+            })
+        </script>
+    </body>
+</html>

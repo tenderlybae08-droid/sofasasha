@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8" lang="ru">
+        <title>Главная</title>
+        <link rel="stylesheet" href="./css/style.css">
+        <script src="C:\Users\Елена\Desktop\Проект\js\script-index.js" defer></script>
+    </head>
+    <body id="mainbody">
+
+        <header>
+            <div>
+                <img src="./images/logo.webp">
+                <h1>Главная Страница</h1>
+                <div></div>
+            </div>
+            <nav>
+                <ul id="navmenu">
+                    <li id="hidden">...</li>
+                    <li><a href="#hero">Главная</a></li>
+                    <li><a href="./pages/about.html">О нас</a></li>
+                    <li><a href="./pages/skills.html">Навыки</a></li>
+                    <li><a href="./pages/portfolio.html">Портфолио</a></li>
+                    <li><a href="./pages/contacts.html">Контакты</a></li>
+                </ul>
+            </nav>
+            <button id="themeChange">☼</button>
+        </header>
+
+        <script>
+            let themeChange = document.getElementById("themeChange");
+            let body = document.querySelector("body");
+            themeChange.addEventListener("click", () => {
+                body.classList.toggle("night");
+            })
+        </script>
+
+        <main id="hero">
+            <p>Здравствуйте! Мы начинающие веб-разработчики</p>
+            <div><img src="./images/pushkin.webp"><p>Работа должна быть игрой. Если это не так, что-то не так.</p></div>
+            <img src="./images/photo1.jpeg">
+            <a href="./pages/about.html"><button>Подробнее обо мне</button></a>
+        </main>
+
+        <footer>
+            <div>
+                <p>Наш сайт</p>
+                <button id="scrollup">^</button>
+            </div>
+            <p id="copyright">© <a id="currentyear"></a> г., София Кочина, Зинченко Александр</p>
+        </footer>
+        <script>
+            let year = document.getElementById("currentyear");
+            document.addEventListener("DOMContentLoaded", () => {
+                let current = new Date;
+                year.textContent = current.getFullYear();
+            })
+
+            let scrollup = document.getElementById("scrollup");
+            scrollup.addEventListener("click", () => {
+                window.scrollTo(0, 0);
+            })
+        </script>
+    </body>
+</html>

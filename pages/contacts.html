@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8" lang="ru">
+        <title>Контакты</title>
+        <link rel="stylesheet" href="C:\Users\Елена\Desktop\Проект\css\style.css">
+    </head>
+    <body id="contactsbody">
+        <header>
+            <div>
+                <img src="../images/logo.webp">
+                <h1>Связаться с нами</h1>
+                <div></div>
+            </div>
+            <p>Телефон: +79288437555</p>
+            <p>Соцсети: <img src="C:\Users\Елена\Desktop\Проект\images\vk.webp"><a href= "https://vk.com/fikusiik">Вконтакте</a></p>
+            <p>Почта: sofasasha@mail.ru</p>
+            <button id="themeChange">☼</button>
+        </header>
+
+        <script>
+            let themeChange = document.getElementById("themeChange");
+            let body = document.querySelector("body");
+            themeChange.addEventListener("click", () => {
+                body.classList.toggle("night");
+            })
+        </script>
+        <main id="contactsmain">
+            <form id="message">
+                <div>
+                Имя: <input type="text" id="nameField" required>
+                Email: <input type="email" id="emailField" required>
+                </div>
+                <div id="inside">
+                <p>Сообщение:</p><button id="send">></button>
+                </div>
+                <textarea id="textField" required></textarea>
+            </form>
+            <img src="C:\Users\Елена\Desktop\Проект\images\map.webp">
+            <p>Карта Западной Европы 1648г.</p>
+        </main>
+        <footer>
+            <div>
+                <p>Наш сайт</p>
+                <a href="C:\Users\Елена\Desktop\Проект\index.html"><button class="returnbtn">Вернуться на главную</button></a>
+                <button id="scrollup">^</button>
+            </div>
+
+            <p id="copyright">© <a id="currentyear"></a> г., София Кочина, Зинченко Александр</p>
+        </footer>
+        <script>
+            let year = document.getElementById("currentyear");
+            document.addEventListener("DOMContentLoaded", () => {
+                let current = new Date;
+                year.textContent = current.getFullYear();
+            })
+
+            let scrollup = document.getElementById("scrollup");
+            scrollup.addEventListener("click", () => {
+                window.scrollTo(0, 0);
+            })
+        </script>
+    </body>
+</html>

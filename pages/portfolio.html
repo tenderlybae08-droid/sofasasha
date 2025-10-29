@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8" lang="ru">
+        <title>Портфолио</title>
+        <link rel="stylesheet" href="C:\Users\Елена\Desktop\Проект\css\style.css">
+        <script src="C:\Users\Елена\Desktop\Проект\js\script-portfolio.js" defer></script>
+    </head>
+    <body id="portfoliobody">
+        <header>
+            <div>
+                <img src="../images/logo.webp">
+                <h1>Портфолио</h1>
+                <div></div>
+            </div>
+            <button id="themeChange">☼</button>
+        </header>
+
+        <script>
+            let themeChange = document.getElementById("themeChange");
+            let body = document.querySelector("body");
+            themeChange.addEventListener("click", () => {
+                body.classList.toggle("night");
+            })
+        </script>
+        <main id="projects">
+            <div>
+                <h2>Проект "Главная"</h2>
+                <p>Наш первый проект с навигацией и картинками</p>
+                <a href="C:\Users\Елена\Desktop\Проект\index.html"><img src="C:\Users\Елена\Desktop\Проект\images\project1.png"></a>
+                <button id="more1">Подробнее</button>
+            </div>
+            <div>
+                <h2>Проект "О нас"</h2>
+                <p>Наш проект с цитатой,кнопками и картинками</p>
+                <a href="C:\Users\Елена\Desktop\Проект\pages\about.html"><img src="C:\Users\Елена\Desktop\Проект\images\project2.png"></a>
+                <button id="more2">Подробнее</button>
+            </div>
+            <div>
+                <h2>Проект "Навыки"</h2>
+                <p>Наш проект с карточками, с линиямим прогресса и анимациями</p>
+                <a href="C:\Users\Елена\Desktop\Проект\pages\skills.html"><img src="C:\Users\Елена\Desktop\Проект\images\project3.png"></a>
+                <button id="more3">Подробнее</button>
+            </div>
+        </main>
+        <footer>
+            <div>
+                <p>Наш сайт</p>
+                <a href="C:\Users\Елена\Desktop\Проект\index.html"><button class="returnbtn">Вернуться на главную</button></a>
+                <button id="scrollup">^</button>
+            </div>
+
+            <p id="copyright">© <a id="currentyear"></a> г., София Кочина, Зинченко Александр</p>
+        </footer>
+        <script>
+            let year = document.getElementById("currentyear");
+            document.addEventListener("DOMContentLoaded", () => {
+                let current = new Date;
+                year.textContent = current.getFullYear();
+            })
+
+            let scrollup = document.getElementById("scrollup");
+            scrollup.addEventListener("click", () => {
+                window.scrollTo(0, 0);
+            })
+        </script>
+    </body>
+</html>
